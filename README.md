@@ -1,16 +1,19 @@
-# React + Vite
+# ToDo List
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Applicazione React con autenticazione Supabase e gestione delle attività tramite API REST di Supabase.
 
-Currently, two official plugins are available:
+## Configurazione
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+1. Crea un progetto Supabase e copia URL e chiave anonima.
+2. Duplica `.env.example` in `.env` e inserisci i valori del progetto:
+   - `VITE_SUPABASE_URL`
+   - `VITE_SUPABASE_ANON_KEY`
+3. Esegui il contenuto di `db.sql` nell’SQL Editor di Supabase.
+4. Avvia l’applicazione:
 
-## React Compiler
+   ```sh
+   npm install
+   npm run dev
+   ```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+La pagina di accesso consente anche la registrazione. Se la conferma email è attiva nel progetto Supabase, conferma l’indirizzo prima di accedere.
